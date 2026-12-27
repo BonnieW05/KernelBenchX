@@ -1,0 +1,1202 @@
+[
+    {
+        "index": 0,
+        "expected": 16,
+        "template": "e1cdb5e8bbc0030ff10eda9480c63432a1bb6378516529fa65d8800b290c073d",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "a100",
+            "gpu": "NVIDIA A100-PCIE-40GB",
+            "compute_capability": "8.0",
+            "sm_count": 108,
+            "total_memory_mib": 40326,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        4096
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        4096
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [],
+                    "dtype": "torch.int32",
+                    "stride": []
+                },
+                {
+                    "shape": [
+                        4096
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                4096
+            ],
+            [
+                4096
+            ],
+            [],
+            [
+                4096
+            ]
+        ],
+        "ms": 0.32767999172210693,
+        "GB/s": 0.20001221208398348,
+        "TFLOPS": 0.00013750000347354224
+    },
+    {
+        "index": 1,
+        "expected": 16,
+        "template": "e1cdb5e8bbc0030ff10eda9480c63432a1bb6378516529fa65d8800b290c073d",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "a100",
+            "gpu": "NVIDIA A100-PCIE-40GB",
+            "compute_capability": "8.0",
+            "sm_count": 108,
+            "total_memory_mib": 40326,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        8192
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        8192
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [],
+                    "dtype": "torch.int32",
+                    "stride": []
+                },
+                {
+                    "shape": [
+                        8192
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                8192
+            ],
+            [
+                8192
+            ],
+            [],
+            [
+                8192
+            ]
+        ],
+        "ms": 0.2457599937915802,
+        "GB/s": 0.5333496228485448,
+        "TFLOPS": 0.000366666675929446
+    },
+    {
+        "index": 2,
+        "expected": 16,
+        "template": "e1cdb5e8bbc0030ff10eda9480c63432a1bb6378516529fa65d8800b290c073d",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "a100",
+            "gpu": "NVIDIA A100-PCIE-40GB",
+            "compute_capability": "8.0",
+            "sm_count": 108,
+            "total_memory_mib": 40326,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        16384
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        16384
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [],
+                    "dtype": "torch.int32",
+                    "stride": []
+                },
+                {
+                    "shape": [
+                        16384
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                16384
+            ],
+            [
+                16384
+            ],
+            [],
+            [
+                16384
+            ]
+        ],
+        "ms": 0.24268800020217896,
+        "GB/s": 1.080185257538936,
+        "TFLOPS": 0.0007426160331366143
+    },
+    {
+        "index": 3,
+        "expected": 16,
+        "template": "e1cdb5e8bbc0030ff10eda9480c63432a1bb6378516529fa65d8800b290c073d",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "a100",
+            "gpu": "NVIDIA A100-PCIE-40GB",
+            "compute_capability": "8.0",
+            "sm_count": 108,
+            "total_memory_mib": 40326,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        32768
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        32768
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [],
+                    "dtype": "torch.int32",
+                    "stride": []
+                },
+                {
+                    "shape": [
+                        32768
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                32768
+            ],
+            [
+                32768
+            ],
+            [],
+            [
+                32768
+            ]
+        ],
+        "ms": 0.25088000297546387,
+        "GB/s": 2.089811837459504,
+        "TFLOPS": 0.0014367346768377229
+    },
+    {
+        "index": 4,
+        "expected": 16,
+        "template": "e1cdb5e8bbc0030ff10eda9480c63432a1bb6378516529fa65d8800b290c073d",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "a100",
+            "gpu": "NVIDIA A100-PCIE-40GB",
+            "compute_capability": "8.0",
+            "sm_count": 108,
+            "total_memory_mib": 40326,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        65536
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        65536
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [],
+                    "dtype": "torch.int32",
+                    "stride": []
+                },
+                {
+                    "shape": [
+                        65536
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                65536
+            ],
+            [
+                65536
+            ],
+            [],
+            [
+                65536
+            ]
+        ],
+        "ms": 0.26009601354599,
+        "GB/s": 4.031511231965079,
+        "TFLOPS": 0.0027716533989573496
+    },
+    {
+        "index": 5,
+        "expected": 16,
+        "template": "e1cdb5e8bbc0030ff10eda9480c63432a1bb6378516529fa65d8800b290c073d",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "a100",
+            "gpu": "NVIDIA A100-PCIE-40GB",
+            "compute_capability": "8.0",
+            "sm_count": 108,
+            "total_memory_mib": 40326,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        131072
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        131072
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [],
+                    "dtype": "torch.int32",
+                    "stride": []
+                },
+                {
+                    "shape": [
+                        131072
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                131072
+            ],
+            [
+                131072
+            ],
+            [],
+            [
+                131072
+            ]
+        ],
+        "ms": 0.2662400007247925,
+        "GB/s": 7.876938079517934,
+        "TFLOPS": 0.005415384600642165
+    },
+    {
+        "index": 6,
+        "expected": 16,
+        "template": "e1cdb5e8bbc0030ff10eda9480c63432a1bb6378516529fa65d8800b290c073d",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "a100",
+            "gpu": "NVIDIA A100-PCIE-40GB",
+            "compute_capability": "8.0",
+            "sm_count": 108,
+            "total_memory_mib": 40326,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        262144
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        262144
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [],
+                    "dtype": "torch.int32",
+                    "stride": []
+                },
+                {
+                    "shape": [
+                        262144
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                262144
+            ],
+            [
+                262144
+            ],
+            [],
+            [
+                262144
+            ]
+        ],
+        "ms": 0.2734079957008362,
+        "GB/s": 15.340838841412028,
+        "TFLOPS": 0.010546816645242615
+    },
+    {
+        "index": 7,
+        "expected": 16,
+        "template": "e1cdb5e8bbc0030ff10eda9480c63432a1bb6378516529fa65d8800b290c073d",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "a100",
+            "gpu": "NVIDIA A100-PCIE-40GB",
+            "compute_capability": "8.0",
+            "sm_count": 108,
+            "total_memory_mib": 40326,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        524288
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        524288
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [],
+                    "dtype": "torch.int32",
+                    "stride": []
+                },
+                {
+                    "shape": [
+                        524288
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                524288
+            ],
+            [
+                524288
+            ],
+            [],
+            [
+                524288
+            ]
+        ],
+        "ms": 0.3051519989967346,
+        "GB/s": 27.48994608450776,
+        "TFLOPS": 0.01889932892119679
+    },
+    {
+        "index": 8,
+        "expected": 16,
+        "template": "e1cdb5e8bbc0030ff10eda9480c63432a1bb6378516529fa65d8800b290c073d",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "a100",
+            "gpu": "NVIDIA A100-PCIE-40GB",
+            "compute_capability": "8.0",
+            "sm_count": 108,
+            "total_memory_mib": 40326,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        1048576
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        1048576
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [],
+                    "dtype": "torch.int32",
+                    "stride": []
+                },
+                {
+                    "shape": [
+                        1048576
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                1048576
+            ],
+            [
+                1048576
+            ],
+            [],
+            [
+                1048576
+            ]
+        ],
+        "ms": 0.3983359932899475,
+        "GB/s": 42.11826267928521,
+        "TFLOPS": 0.028956298688288994
+    },
+    {
+        "index": 9,
+        "expected": 16,
+        "template": "e1cdb5e8bbc0030ff10eda9480c63432a1bb6378516529fa65d8800b290c073d",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "a100",
+            "gpu": "NVIDIA A100-PCIE-40GB",
+            "compute_capability": "8.0",
+            "sm_count": 108,
+            "total_memory_mib": 40326,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        2097152
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        2097152
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [],
+                    "dtype": "torch.int32",
+                    "stride": []
+                },
+                {
+                    "shape": [
+                        2097152
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                2097152
+            ],
+            [
+                2097152
+            ],
+            [],
+            [
+                2097152
+            ]
+        ],
+        "ms": 0.6318079829216003,
+        "GB/s": 53.10859771799322,
+        "TFLOPS": 0.03651215657853209
+    },
+    {
+        "index": 10,
+        "expected": 16,
+        "template": "e1cdb5e8bbc0030ff10eda9480c63432a1bb6378516529fa65d8800b290c073d",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "a100",
+            "gpu": "NVIDIA A100-PCIE-40GB",
+            "compute_capability": "8.0",
+            "sm_count": 108,
+            "total_memory_mib": 40326,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        4194304
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        4194304
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [],
+                    "dtype": "torch.int32",
+                    "stride": []
+                },
+                {
+                    "shape": [
+                        4194304
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                4194304
+            ],
+            [
+                4194304
+            ],
+            [],
+            [
+                4194304
+            ]
+        ],
+        "ms": 1.1745280027389526,
+        "GB/s": 57.136882086680586,
+        "TFLOPS": 0.03928160409322685
+    },
+    {
+        "index": 11,
+        "expected": 16,
+        "template": "e1cdb5e8bbc0030ff10eda9480c63432a1bb6378516529fa65d8800b290c073d",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "a100",
+            "gpu": "NVIDIA A100-PCIE-40GB",
+            "compute_capability": "8.0",
+            "sm_count": 108,
+            "total_memory_mib": 40326,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        8388608
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        8388608
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [],
+                    "dtype": "torch.int32",
+                    "stride": []
+                },
+                {
+                    "shape": [
+                        8388608
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                8388608
+            ],
+            [
+                8388608
+            ],
+            [],
+            [
+                8388608
+            ]
+        ],
+        "ms": 2.308095932006836,
+        "GB/s": 58.15084639194386,
+        "TFLOPS": 0.03997870570300312
+    },
+    {
+        "index": 12,
+        "expected": 16,
+        "template": "e1cdb5e8bbc0030ff10eda9480c63432a1bb6378516529fa65d8800b290c073d",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "a100",
+            "gpu": "NVIDIA A100-PCIE-40GB",
+            "compute_capability": "8.0",
+            "sm_count": 108,
+            "total_memory_mib": 40326,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        16777216
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        16777216
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [],
+                    "dtype": "torch.int32",
+                    "stride": []
+                },
+                {
+                    "shape": [
+                        16777216
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                16777216
+            ],
+            [
+                16777216
+            ],
+            [],
+            [
+                16777216
+            ]
+        ],
+        "ms": 4.5404157638549805,
+        "GB/s": 59.12133909342444,
+        "TFLOPS": 0.040645920021057894
+    },
+    {
+        "index": 13,
+        "expected": 16,
+        "template": "e1cdb5e8bbc0030ff10eda9480c63432a1bb6378516529fa65d8800b290c073d",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "a100",
+            "gpu": "NVIDIA A100-PCIE-40GB",
+            "compute_capability": "8.0",
+            "sm_count": 108,
+            "total_memory_mib": 40326,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        33554432
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        33554432
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [],
+                    "dtype": "torch.int32",
+                    "stride": []
+                },
+                {
+                    "shape": [
+                        33554432
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                33554432
+            ],
+            [
+                33554432
+            ],
+            [],
+            [
+                33554432
+            ]
+        ],
+        "ms": 8.922112464904785,
+        "GB/s": 60.173072028825786,
+        "TFLOPS": 0.04136898671159476
+    },
+    {
+        "index": 14,
+        "expected": 16,
+        "template": "e1cdb5e8bbc0030ff10eda9480c63432a1bb6378516529fa65d8800b290c073d",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "a100",
+            "gpu": "NVIDIA A100-PCIE-40GB",
+            "compute_capability": "8.0",
+            "sm_count": 108,
+            "total_memory_mib": 40326,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        67108864
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        67108864
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [],
+                    "dtype": "torch.int32",
+                    "stride": []
+                },
+                {
+                    "shape": [
+                        67108864
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                67108864
+            ],
+            [
+                67108864
+            ],
+            [],
+            [
+                67108864
+            ]
+        ],
+        "ms": 17.762304306030273,
+        "GB/s": 60.45059298052148,
+        "TFLOPS": 0.041559782519286256
+    },
+    {
+        "index": 15,
+        "expected": 16,
+        "template": "e1cdb5e8bbc0030ff10eda9480c63432a1bb6378516529fa65d8800b290c073d",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "a100",
+            "gpu": "NVIDIA A100-PCIE-40GB",
+            "compute_capability": "8.0",
+            "sm_count": 108,
+            "total_memory_mib": 40326,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        134217728
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        134217728
+                    ],
+                    "dtype": "torch.int32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [],
+                    "dtype": "torch.int32",
+                    "stride": []
+                },
+                {
+                    "shape": [
+                        134217728
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                134217728
+            ],
+            [
+                134217728
+            ],
+            [],
+            [
+                134217728
+            ]
+        ],
+        "ms": 35.25734519958496,
+        "GB/s": 60.90883019817611,
+        "TFLOPS": 0.041874820683248146
+    }
+]

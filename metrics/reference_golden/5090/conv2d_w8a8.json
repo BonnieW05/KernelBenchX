@@ -1,0 +1,227 @@
+[
+    {
+        "index": 0,
+        "expected": 3,
+        "template": "ea7722bf4827a23ae925b83f03236a4e9bae8d101ea4139bd1c884fae3834cf2",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "5090",
+            "gpu": "NVIDIA GeForce RTX 5090",
+            "compute_capability": "12.0",
+            "sm_count": 170,
+            "total_memory_mib": 32110,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        1,
+                        3,
+                        224,
+                        224
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        150528,
+                        50176,
+                        224,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        64,
+                        3,
+                        7,
+                        7
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        147,
+                        49,
+                        7,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                1,
+                3,
+                224,
+                224
+            ],
+            [
+                64,
+                3,
+                7,
+                7
+            ]
+        ],
+        "ms": 0.049247998744249344,
+        "GB/s": 264.5822029777712,
+        "TFLOPS": 18.492008268789625
+    },
+    {
+        "index": 1,
+        "expected": 3,
+        "template": "ea7722bf4827a23ae925b83f03236a4e9bae8d101ea4139bd1c884fae3834cf2",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "5090",
+            "gpu": "NVIDIA GeForce RTX 5090",
+            "compute_capability": "12.0",
+            "sm_count": 170,
+            "total_memory_mib": 32110,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        2,
+                        64,
+                        56,
+                        56
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        200704,
+                        3136,
+                        56,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        128,
+                        64,
+                        3,
+                        3
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        576,
+                        9,
+                        3,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                2,
+                64,
+                56,
+                56
+            ],
+            [
+                128,
+                64,
+                3,
+                3
+            ]
+        ],
+        "ms": 0.05990400165319443,
+        "GB/s": 85.33333097835558,
+        "TFLOPS": 15.43876880469941
+    },
+    {
+        "index": 2,
+        "expected": 3,
+        "template": "ea7722bf4827a23ae925b83f03236a4e9bae8d101ea4139bd1c884fae3834cf2",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "5090",
+            "gpu": "NVIDIA GeForce RTX 5090",
+            "compute_capability": "12.0",
+            "sm_count": 170,
+            "total_memory_mib": 32110,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        4,
+                        128,
+                        28,
+                        28
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        100352,
+                        784,
+                        28,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        256,
+                        128,
+                        3,
+                        3
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1152,
+                        9,
+                        3,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                4,
+                128,
+                28,
+                28
+            ],
+            [
+                256,
+                128,
+                3,
+                3
+            ]
+        ],
+        "ms": 0.2199680060148239,
+        "GB/s": 27.260982670342912,
+        "TFLOPS": 8.40889590041266
+    }
+]

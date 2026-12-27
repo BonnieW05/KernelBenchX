@@ -1,0 +1,1955 @@
+[
+    {
+        "index": 0,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        256,
+                        256
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        256,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        256,
+                        256
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        256,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                256,
+                256
+            ],
+            [
+                256,
+                256
+            ]
+        ],
+        "ms": 0.008191999979317188,
+        "GB/s": 48.00000012118835,
+        "TFLOPS": 4.096000010341406
+    },
+    {
+        "index": 1,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        384,
+                        384
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        384,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        384,
+                        384
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        384,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                384,
+                384
+            ],
+            [
+                384,
+                384
+            ]
+        ],
+        "ms": 0.009312000125646591,
+        "GB/s": 95.01030799637873,
+        "TFLOPS": 12.161319423536476
+    },
+    {
+        "index": 2,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        512,
+                        512
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        512,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        512,
+                        512
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        512,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                512,
+                512
+            ],
+            [
+                512,
+                512
+            ]
+        ],
+        "ms": 0.011264000087976456,
+        "GB/s": 139.63636254574644,
+        "TFLOPS": 23.831272541140724
+    },
+    {
+        "index": 3,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        640,
+                        640
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        640,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        640,
+                        640
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        640,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                640,
+                640
+            ],
+            [
+                640,
+                640
+            ]
+        ],
+        "ms": 0.011264000087976456,
+        "GB/s": 218.1818164777288,
+        "TFLOPS": 46.545454181915474
+    },
+    {
+        "index": 4,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        768,
+                        768
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        768,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        768,
+                        768
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        768,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                768,
+                768
+            ],
+            [
+                768,
+                768
+            ]
+        ],
+        "ms": 0.01740800030529499,
+        "GB/s": 203.29411408176273,
+        "TFLOPS": 52.04329320493126
+    },
+    {
+        "index": 5,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        896,
+                        896
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        896,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        896,
+                        896
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        896,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                896,
+                896
+            ],
+            [
+                896,
+                896
+            ]
+        ],
+        "ms": 0.01945599913597107,
+        "GB/s": 247.5789583632495,
+        "TFLOPS": 73.9435822311572
+    },
+    {
+        "index": 6,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        1024,
+                        1024
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        1024,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        1024,
+                        1024
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        1024,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                1024,
+                1024
+            ],
+            [
+                1024,
+                1024
+            ]
+        ],
+        "ms": 0.02457600086927414,
+        "GB/s": 255.99999094506137,
+        "TFLOPS": 87.38133024258096
+    },
+    {
+        "index": 7,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        1152,
+                        1152
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        1152,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        1152,
+                        1152
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        1152,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                1152,
+                1152
+            ],
+            [
+                1152,
+                1152
+            ]
+        ],
+        "ms": 0.035840000957250595,
+        "GB/s": 222.17142263745183,
+        "TFLOPS": 85.3138262927815
+    },
+    {
+        "index": 8,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        1280,
+                        1280
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        1280,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        1280,
+                        1280
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        1280,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                1280,
+                1280
+            ],
+            [
+                1280,
+                1280
+            ]
+        ],
+        "ms": 0.04198399931192398,
+        "GB/s": 234.14634530084044,
+        "TFLOPS": 99.90244066169193
+    },
+    {
+        "index": 9,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        1408,
+                        1408
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        1408,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        1408,
+                        1408
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        1408,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                1408,
+                1408
+            ],
+            [
+                1408,
+                1408
+            ]
+        ],
+        "ms": 0.04915200173854828,
+        "GB/s": 241.99999144025332,
+        "TFLOPS": 113.57866264929224
+    },
+    {
+        "index": 10,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        1536,
+                        1536
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        1536,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        1536,
+                        1536
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        1536,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                1536,
+                1536
+            ],
+            [
+                1536,
+                1536
+            ]
+        ],
+        "ms": 0.06143999844789505,
+        "GB/s": 230.40000582039372,
+        "TFLOPS": 117.96480298004158
+    },
+    {
+        "index": 11,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        1664,
+                        1664
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        1664,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        1664,
+                        1664
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        1664,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                1664,
+                1664
+            ],
+            [
+                1664,
+                1664
+            ]
+        ],
+        "ms": 0.07577600330114365,
+        "GB/s": 219.2432336920211,
+        "TFLOPS": 121.60691362117437
+    },
+    {
+        "index": 12,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        1792,
+                        1792
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        1792,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        1792,
+                        1792
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        1792,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                1792,
+                1792
+            ],
+            [
+                1792,
+                1792
+            ]
+        ],
+        "ms": 0.09011200070381165,
+        "GB/s": 213.8181801481742,
+        "TFLOPS": 127.72072627517606
+    },
+    {
+        "index": 13,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        1920,
+                        1920
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        1920,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        1920,
+                        1920
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        1920,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                1920,
+                1920
+            ],
+            [
+                1920,
+                1920
+            ]
+        ],
+        "ms": 0.10956799983978271,
+        "GB/s": 201.86915917369055,
+        "TFLOPS": 129.19626187116197
+    },
+    {
+        "index": 14,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        2048,
+                        2048
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        2048,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        2048,
+                        2048
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        2048,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                2048,
+                2048
+            ],
+            [
+                2048,
+                2048
+            ]
+        ],
+        "ms": 0.10649599879980087,
+        "GB/s": 236.3076949708561,
+        "TFLOPS": 161.31938643343776
+    },
+    {
+        "index": 15,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        2176,
+                        2176
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        2176,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        2176,
+                        2176
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        2176,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                2176,
+                2176
+            ],
+            [
+                2176,
+                2176
+            ]
+        ],
+        "ms": 0.14745600521564484,
+        "GB/s": 192.66665985188214,
+        "TFLOPS": 139.74755061256516
+    },
+    {
+        "index": 16,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        2304,
+                        2304
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        2304,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        2304,
+                        2304
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        2304,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                2304,
+                2304
+            ],
+            [
+                2304,
+                2304
+            ]
+        ],
+        "ms": 0.1740799993276596,
+        "GB/s": 182.9647065890083,
+        "TFLOPS": 140.5168946603584
+    },
+    {
+        "index": 17,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        2432,
+                        2432
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        2432,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        2432,
+                        2432
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        2432,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                2432,
+                2432
+            ],
+            [
+                2432,
+                2432
+            ]
+        ],
+        "ms": 0.20070399343967438,
+        "GB/s": 176.81633231013194,
+        "TFLOPS": 143.33910672608027
+    },
+    {
+        "index": 18,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        2560,
+                        2560
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        2560,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        2560,
+                        2560
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        2560,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                2560,
+                2560
+            ],
+            [
+                2560,
+                2560
+            ]
+        ],
+        "ms": 0.22937600314617157,
+        "GB/s": 171.42856907721955,
+        "TFLOPS": 146.28571227922734
+    },
+    {
+        "index": 19,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        2688,
+                        2688
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        2688,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        2688,
+                        2688
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        2688,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                2688,
+                2688
+            ],
+            [
+                2688,
+                2688
+            ]
+        ],
+        "ms": 0.26316800713539124,
+        "GB/s": 164.73151304328871,
+        "TFLOPS": 147.59943568678668
+    },
+    {
+        "index": 20,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        2816,
+                        2816
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        2816,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        2816,
+                        2816
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        2816,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                2816,
+                2816
+            ],
+            [
+                2816,
+                2816
+            ]
+        ],
+        "ms": 0.31334400177001953,
+        "GB/s": 151.84313639716953,
+        "TFLOPS": 142.5300906981431
+    },
+    {
+        "index": 21,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        2944,
+                        2944
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        2944,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        2944,
+                        2944
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        2944,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                2944,
+                2944
+            ],
+            [
+                2944,
+                2944
+            ]
+        ],
+        "ms": 0.3491840064525604,
+        "GB/s": 148.92668346499718,
+        "TFLOPS": 146.1467187069839
+    },
+    {
+        "index": 22,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        3072,
+                        3072
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        3072,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        3072,
+                        3072
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        3072,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                3072,
+                3072
+            ],
+            [
+                3072,
+                3072
+            ]
+        ],
+        "ms": 0.3850240111351013,
+        "GB/s": 147.06382553406903,
+        "TFLOPS": 150.59335734688668
+    },
+    {
+        "index": 23,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        3200,
+                        3200
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        3200,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        3200,
+                        3200
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        3200,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                3200,
+                3200
+            ],
+            [
+                3200,
+                3200
+            ]
+        ],
+        "ms": 0.4331519901752472,
+        "GB/s": 141.84397484851044,
+        "TFLOPS": 151.30023983841113
+    },
+    {
+        "index": 24,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        3328,
+                        3328
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        3328,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        3328,
+                        3328
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        3328,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                3328,
+                3328
+            ],
+            [
+                3328,
+                3328
+            ]
+        ],
+        "ms": 0.48742398619651794,
+        "GB/s": 136.33613831471868,
+        "TFLOPS": 151.24222277046124
+    },
+    {
+        "index": 25,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        3456,
+                        3456
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        3456,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        3456,
+                        3456
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        3456,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                3456,
+                3456
+            ],
+            [
+                3456,
+                3456
+            ]
+        ],
+        "ms": 0.5416960120201111,
+        "GB/s": 132.29489309465214,
+        "TFLOPS": 152.40371684503927
+    },
+    {
+        "index": 26,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        3584,
+                        3584
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        3584,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        3584,
+                        3584
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        3584,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                3584,
+                3584
+            ],
+            [
+                3584,
+                3584
+            ]
+        ],
+        "ms": 0.6103039979934692,
+        "GB/s": 126.28187960981491,
+        "TFLOPS": 150.86475217385888
+    },
+    {
+        "index": 27,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        3712,
+                        3712
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        3712,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        3712,
+                        3712
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        3712,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                3712,
+                3712
+            ],
+            [
+                3712,
+                3712
+            ]
+        ],
+        "ms": 0.681984007358551,
+        "GB/s": 121.22522391721508,
+        "TFLOPS": 149.99601039356747
+    },
+    {
+        "index": 28,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        3840,
+                        3840
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        3840,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        3840,
+                        3840
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        3840,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                3840,
+                3840
+            ],
+            [
+                3840,
+                3840
+            ]
+        ],
+        "ms": 0.7464960217475891,
+        "GB/s": 118.51851506573114,
+        "TFLOPS": 151.70369928413584
+    },
+    {
+        "index": 29,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        3968,
+                        3968
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        3968,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        3968,
+                        3968
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        3968,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                3968,
+                3968
+            ],
+            [
+                3968,
+                3968
+            ]
+        ],
+        "ms": 0.8110079765319824,
+        "GB/s": 116.48485185555327,
+        "TFLOPS": 154.07063072094513
+    },
+    {
+        "index": 30,
+        "expected": 31,
+        "template": "eeb3272e430400d8d17466c011747978a5fba338937b26415502fc207afda288",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        4096,
+                        4096
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        4096,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        4096,
+                        4096
+                    ],
+                    "dtype": "torch.bfloat16",
+                    "stride": [
+                        4096,
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                4096,
+                4096
+            ],
+            [
+                4096,
+                4096
+            ]
+        ],
+        "ms": 0.8970239758491516,
+        "GB/s": 112.21918110350272,
+        "TFLOPS": 153.21658859998237
+    }
+]

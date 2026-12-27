@@ -1,0 +1,482 @@
+[
+    {
+        "index": 0,
+        "expected": 8,
+        "template": "d558dc69e91f2e2d1de0aab9db1e4360a5ce3f3edd41aa6ba89b1863e69753e1",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "h800",
+            "gpu": "NVIDIA H800 PCIe",
+            "compute_capability": "9.0",
+            "sm_count": 114,
+            "total_memory_mib": 81092,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        256,
+                        1000
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1000,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "torch.int64",
+                    "stride": [
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                256,
+                1000
+            ],
+            [
+                256
+            ]
+        ],
+        "ms": 0.017472000792622566,
+        "GB/s": 58.72550099890354,
+        "TFLOPS": 0.16128936997243623
+    },
+    {
+        "index": 1,
+        "expected": 8,
+        "template": "d558dc69e91f2e2d1de0aab9db1e4360a5ce3f3edd41aa6ba89b1863e69753e1",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "h800",
+            "gpu": "NVIDIA H800 PCIe",
+            "compute_capability": "9.0",
+            "sm_count": 114,
+            "total_memory_mib": 81092,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        512,
+                        1000
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1000,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        512
+                    ],
+                    "dtype": "torch.int64",
+                    "stride": [
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                512,
+                1000
+            ],
+            [
+                512
+            ]
+        ],
+        "ms": 0.024800000712275505,
+        "GB/s": 82.74596536540628,
+        "TFLOPS": 0.22726192895672964
+    },
+    {
+        "index": 2,
+        "expected": 8,
+        "template": "d558dc69e91f2e2d1de0aab9db1e4360a5ce3f3edd41aa6ba89b1863e69753e1",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "h800",
+            "gpu": "NVIDIA H800 PCIe",
+            "compute_capability": "9.0",
+            "sm_count": 114,
+            "total_memory_mib": 81092,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        1024,
+                        1000
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1000,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        1024
+                    ],
+                    "dtype": "torch.int64",
+                    "stride": [
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                1024,
+                1000
+            ],
+            [
+                1024
+            ]
+        ],
+        "ms": 0.02691200003027916,
+        "GB/s": 152.50431017324235,
+        "TFLOPS": 0.4188537450697629
+    },
+    {
+        "index": 3,
+        "expected": 8,
+        "template": "d558dc69e91f2e2d1de0aab9db1e4360a5ce3f3edd41aa6ba89b1863e69753e1",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "h800",
+            "gpu": "NVIDIA H800 PCIe",
+            "compute_capability": "9.0",
+            "sm_count": 114,
+            "total_memory_mib": 81092,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        2048,
+                        1000
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1000,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        2048
+                    ],
+                    "dtype": "torch.int64",
+                    "stride": [
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                2048,
+                1000
+            ],
+            [
+                2048
+            ]
+        ],
+        "ms": 0.030719999223947525,
+        "GB/s": 267.20013695837656,
+        "TFLOPS": 0.7338666852056985
+    },
+    {
+        "index": 4,
+        "expected": 8,
+        "template": "d558dc69e91f2e2d1de0aab9db1e4360a5ce3f3edd41aa6ba89b1863e69753e1",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "h800",
+            "gpu": "NVIDIA H800 PCIe",
+            "compute_capability": "9.0",
+            "sm_count": 114,
+            "total_memory_mib": 81092,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        4096,
+                        1000
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1000,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        4096
+                    ],
+                    "dtype": "torch.int64",
+                    "stride": [
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                4096,
+                1000
+            ],
+            [
+                4096
+            ]
+        ],
+        "ms": 0.03948799893260002,
+        "GB/s": 415.7407932476123,
+        "TFLOPS": 1.1418347148195491
+    },
+    {
+        "index": 5,
+        "expected": 8,
+        "template": "d558dc69e91f2e2d1de0aab9db1e4360a5ce3f3edd41aa6ba89b1863e69753e1",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "h800",
+            "gpu": "NVIDIA H800 PCIe",
+            "compute_capability": "9.0",
+            "sm_count": 114,
+            "total_memory_mib": 81092,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        8192,
+                        1000
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1000,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        8192
+                    ],
+                    "dtype": "torch.int64",
+                    "stride": [
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                8192,
+                1000
+            ],
+            [
+                8192
+            ]
+        ],
+        "ms": 0.06022400036454201,
+        "GB/s": 545.1902862854549,
+        "TFLOPS": 1.4973687475781448
+    },
+    {
+        "index": 6,
+        "expected": 8,
+        "template": "d558dc69e91f2e2d1de0aab9db1e4360a5ce3f3edd41aa6ba89b1863e69753e1",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "h800",
+            "gpu": "NVIDIA H800 PCIe",
+            "compute_capability": "9.0",
+            "sm_count": 114,
+            "total_memory_mib": 81092,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        16384,
+                        1000
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1000,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        16384
+                    ],
+                    "dtype": "torch.int64",
+                    "stride": [
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                16384,
+                1000
+            ],
+            [
+                16384
+            ]
+        ],
+        "ms": 0.0982080027461052,
+        "GB/s": 668.65300346009,
+        "TFLOPS": 1.836460033366809
+    },
+    {
+        "index": 7,
+        "expected": 8,
+        "template": "d558dc69e91f2e2d1de0aab9db1e4360a5ce3f3edd41aa6ba89b1863e69753e1",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "h800",
+            "gpu": "NVIDIA H800 PCIe",
+            "compute_capability": "9.0",
+            "sm_count": 114,
+            "total_memory_mib": 81092,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        32768,
+                        1000
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1000,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        32768
+                    ],
+                    "dtype": "torch.int64",
+                    "stride": [
+                        1
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                32768,
+                1000
+            ],
+            [
+                32768
+            ]
+        ],
+        "ms": 0.18675200641155243,
+        "GB/s": 703.2542810307162,
+        "TFLOPS": 1.9314927369780943
+    }
+]

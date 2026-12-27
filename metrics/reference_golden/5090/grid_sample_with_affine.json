@@ -1,0 +1,566 @@
+[
+    {
+        "index": 0,
+        "expected": 6,
+        "template": "ac31727e7fccaed7d8ca1ad0fdc99bce10d1759ba0e77992834e1d0b0f3924c2",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "5090",
+            "gpu": "NVIDIA GeForce RTX 5090",
+            "compute_capability": "12.0",
+            "sm_count": 170,
+            "total_memory_mib": 32110,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        1,
+                        3,
+                        256,
+                        256
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        196608,
+                        65536,
+                        256,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        1,
+                        2,
+                        3
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        6,
+                        3,
+                        1
+                    ]
+                },
+                {
+                    "tuple": [
+                        {
+                            "int": 1
+                        },
+                        {
+                            "int": 3
+                        },
+                        {
+                            "int": 32
+                        },
+                        {
+                            "int": 32
+                        }
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                1,
+                3,
+                256,
+                256
+            ],
+            [
+                1,
+                2,
+                3
+            ],
+            [
+                1,
+                3,
+                32,
+                32
+            ]
+        ],
+        "ms": 0.01740800030529499,
+        "GB/s": 45.88235213650895,
+        "TFLOPS": 0.0018235293797843298
+    },
+    {
+        "index": 1,
+        "expected": 6,
+        "template": "ac31727e7fccaed7d8ca1ad0fdc99bce10d1759ba0e77992834e1d0b0f3924c2",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "5090",
+            "gpu": "NVIDIA GeForce RTX 5090",
+            "compute_capability": "12.0",
+            "sm_count": 170,
+            "total_memory_mib": 32110,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        1,
+                        3,
+                        256,
+                        256
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        196608,
+                        65536,
+                        256,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        1,
+                        2,
+                        3
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        6,
+                        3,
+                        1
+                    ]
+                },
+                {
+                    "tuple": [
+                        {
+                            "int": 1
+                        },
+                        {
+                            "int": 3
+                        },
+                        {
+                            "int": 64
+                        },
+                        {
+                            "int": 64
+                        }
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                1,
+                3,
+                256,
+                256
+            ],
+            [
+                1,
+                2,
+                3
+            ],
+            [
+                1,
+                3,
+                64,
+                64
+            ]
+        ],
+        "ms": 0.017503999173641205,
+        "GB/s": 47.7367481402926,
+        "TFLOPS": 0.007254113687985639
+    },
+    {
+        "index": 2,
+        "expected": 6,
+        "template": "ac31727e7fccaed7d8ca1ad0fdc99bce10d1759ba0e77992834e1d0b0f3924c2",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "5090",
+            "gpu": "NVIDIA GeForce RTX 5090",
+            "compute_capability": "12.0",
+            "sm_count": 170,
+            "total_memory_mib": 32110,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        1,
+                        3,
+                        256,
+                        256
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        196608,
+                        65536,
+                        256,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        1,
+                        2,
+                        3
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        6,
+                        3,
+                        1
+                    ]
+                },
+                {
+                    "tuple": [
+                        {
+                            "int": 1
+                        },
+                        {
+                            "int": 3
+                        },
+                        {
+                            "int": 128
+                        },
+                        {
+                            "int": 128
+                        }
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                1,
+                3,
+                256,
+                256
+            ],
+            [
+                1,
+                2,
+                3
+            ],
+            [
+                1,
+                3,
+                128,
+                128
+            ]
+        ],
+        "ms": 0.016383999958634377,
+        "GB/s": 60.00000015148544,
+        "TFLOPS": 0.031000000078267476
+    },
+    {
+        "index": 3,
+        "expected": 6,
+        "template": "ac31727e7fccaed7d8ca1ad0fdc99bce10d1759ba0e77992834e1d0b0f3924c2",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "5090",
+            "gpu": "NVIDIA GeForce RTX 5090",
+            "compute_capability": "12.0",
+            "sm_count": 170,
+            "total_memory_mib": 32110,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        1,
+                        3,
+                        256,
+                        256
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        196608,
+                        65536,
+                        256,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        1,
+                        2,
+                        3
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        6,
+                        3,
+                        1
+                    ]
+                },
+                {
+                    "tuple": [
+                        {
+                            "int": 1
+                        },
+                        {
+                            "int": 3
+                        },
+                        {
+                            "int": 256
+                        },
+                        {
+                            "int": 256
+                        }
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                1,
+                3,
+                256,
+                256
+            ],
+            [
+                1,
+                2,
+                3
+            ],
+            [
+                1,
+                3,
+                256,
+                256
+            ]
+        ],
+        "ms": 0.01945599913597107,
+        "GB/s": 80.84210885330596,
+        "TFLOPS": 0.10442105726885353
+    },
+    {
+        "index": 4,
+        "expected": 6,
+        "template": "ac31727e7fccaed7d8ca1ad0fdc99bce10d1759ba0e77992834e1d0b0f3924c2",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "5090",
+            "gpu": "NVIDIA GeForce RTX 5090",
+            "compute_capability": "12.0",
+            "sm_count": 170,
+            "total_memory_mib": 32110,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        1,
+                        3,
+                        256,
+                        256
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        196608,
+                        65536,
+                        256,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        1,
+                        2,
+                        3
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        6,
+                        3,
+                        1
+                    ]
+                },
+                {
+                    "tuple": [
+                        {
+                            "int": 1
+                        },
+                        {
+                            "int": 3
+                        },
+                        {
+                            "int": 512
+                        },
+                        {
+                            "int": 512
+                        }
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                1,
+                3,
+                256,
+                256
+            ],
+            [
+                1,
+                2,
+                3
+            ],
+            [
+                1,
+                3,
+                512,
+                512
+            ]
+        ],
+        "ms": 0.034272000193595886,
+        "GB/s": 114.73389290931344,
+        "TFLOPS": 0.2371167120125811
+    },
+    {
+        "index": 5,
+        "expected": 6,
+        "template": "ac31727e7fccaed7d8ca1ad0fdc99bce10d1759ba0e77992834e1d0b0f3924c2",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "5090",
+            "gpu": "NVIDIA GeForce RTX 5090",
+            "compute_capability": "12.0",
+            "sm_count": 170,
+            "total_memory_mib": 32110,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        1,
+                        3,
+                        256,
+                        256
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        196608,
+                        65536,
+                        256,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        1,
+                        2,
+                        3
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        6,
+                        3,
+                        1
+                    ]
+                },
+                {
+                    "tuple": [
+                        {
+                            "int": 1
+                        },
+                        {
+                            "int": 3
+                        },
+                        {
+                            "int": 1024
+                        },
+                        {
+                            "int": 1024
+                        }
+                    ]
+                }
+            ]
+        },
+        "input_size": [
+            [
+                1,
+                3,
+                256,
+                256
+            ],
+            [
+                1,
+                2,
+                3
+            ],
+            [
+                1,
+                3,
+                1024,
+                1024
+            ]
+        ],
+        "ms": 0.08191999793052673,
+        "GB/s": 163.20000412277886,
+        "TFLOPS": 0.39680001002401144
+    }
+]

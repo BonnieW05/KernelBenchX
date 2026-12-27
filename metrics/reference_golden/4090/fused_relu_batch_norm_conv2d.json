@@ -1,0 +1,797 @@
+[
+    {
+        "index": 0,
+        "expected": 5,
+        "template": "7e1a9379a2637b5011abafef9cab6be20aae7b921a6ff2036d78f5d10d1c74c4",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        1,
+                        64,
+                        32,
+                        32
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        65536,
+                        1024,
+                        32,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        128,
+                        64,
+                        3,
+                        3
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        576,
+                        9,
+                        3,
+                        1
+                    ]
+                },
+                {
+                    "NoneType": null
+                },
+                {
+                    "int": 1
+                },
+                {
+                    "int": 1
+                },
+                {
+                    "int": 1
+                },
+                {
+                    "int": 1
+                },
+                {
+                    "shape": [
+                        128
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        128
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        128
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        128
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "bool": false
+                },
+                {
+                    "float": 0.1
+                },
+                {
+                    "float": 1e-05
+                },
+                {
+                    "bool": false
+                }
+            ]
+        },
+        "input_size": [
+            [
+                1,
+                64,
+                32,
+                32
+            ],
+            [
+                128,
+                64,
+                3,
+                3
+            ],
+            null,
+            1,
+            1,
+            1,
+            1,
+            [
+                128
+            ],
+            [
+                128
+            ],
+            [
+                128
+            ],
+            [
+                128
+            ],
+            false,
+            0.1,
+            1e-05,
+            false
+        ],
+        "ms": 0.021503999829292297,
+        "GB/s": 50.38095278089735,
+        "TFLOPS": 7.058285770317325
+    },
+    {
+        "index": 1,
+        "expected": 5,
+        "template": "7e1a9379a2637b5011abafef9cab6be20aae7b921a6ff2036d78f5d10d1c74c4",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        1,
+                        128,
+                        64,
+                        64
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        524288,
+                        4096,
+                        64,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        256,
+                        128,
+                        3,
+                        3
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1152,
+                        9,
+                        3,
+                        1
+                    ]
+                },
+                {
+                    "NoneType": null
+                },
+                {
+                    "int": 1
+                },
+                {
+                    "int": 1
+                },
+                {
+                    "int": 1
+                },
+                {
+                    "int": 1
+                },
+                {
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "bool": false
+                },
+                {
+                    "float": 0.1
+                },
+                {
+                    "float": 1e-05
+                },
+                {
+                    "bool": false
+                }
+            ]
+        },
+        "input_size": [
+            [
+                1,
+                128,
+                64,
+                64
+            ],
+            [
+                256,
+                128,
+                3,
+                3
+            ],
+            null,
+            1,
+            1,
+            1,
+            1,
+            [
+                256
+            ],
+            [
+                256
+            ],
+            [
+                256
+            ],
+            [
+                256
+            ],
+            false,
+            0.1,
+            1e-05,
+            false
+        ],
+        "ms": 0.056352000683546066,
+        "GB/s": 132.65190071916373,
+        "TFLOPS": 42.98357699138886
+    },
+    {
+        "index": 2,
+        "expected": 5,
+        "template": "7e1a9379a2637b5011abafef9cab6be20aae7b921a6ff2036d78f5d10d1c74c4",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        1,
+                        256,
+                        128,
+                        128
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        4194304,
+                        16384,
+                        128,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        512,
+                        256,
+                        3,
+                        3
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        2304,
+                        9,
+                        3,
+                        1
+                    ]
+                },
+                {
+                    "NoneType": null
+                },
+                {
+                    "int": 1
+                },
+                {
+                    "int": 1
+                },
+                {
+                    "int": 1
+                },
+                {
+                    "int": 1
+                },
+                {
+                    "shape": [
+                        512
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        512
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        512
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        512
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "bool": false
+                },
+                {
+                    "float": 0.1
+                },
+                {
+                    "float": 1e-05
+                },
+                {
+                    "bool": false
+                }
+            ]
+        },
+        "input_size": [
+            [
+                1,
+                256,
+                128,
+                128
+            ],
+            [
+                512,
+                256,
+                3,
+                3
+            ],
+            null,
+            1,
+            1,
+            1,
+            1,
+            [
+                512
+            ],
+            [
+                512
+            ],
+            [
+                512
+            ],
+            [
+                512
+            ],
+            false,
+            0.1,
+            1e-05,
+            false
+        ],
+        "ms": 0.5898240208625793,
+        "GB/s": 93.34721892045125,
+        "TFLOPS": 65.62133101225074
+    },
+    {
+        "index": 3,
+        "expected": 5,
+        "template": "7e1a9379a2637b5011abafef9cab6be20aae7b921a6ff2036d78f5d10d1c74c4",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        1,
+                        512,
+                        256,
+                        256
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        33554432,
+                        65536,
+                        256,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        1024,
+                        512,
+                        3,
+                        3
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        4608,
+                        9,
+                        3,
+                        1
+                    ]
+                },
+                {
+                    "NoneType": null
+                },
+                {
+                    "int": 1
+                },
+                {
+                    "int": 1
+                },
+                {
+                    "int": 1
+                },
+                {
+                    "int": 1
+                },
+                {
+                    "shape": [
+                        1024
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        1024
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        1024
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        1024
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "bool": false
+                },
+                {
+                    "float": 0.1
+                },
+                {
+                    "float": 1e-05
+                },
+                {
+                    "bool": false
+                }
+            ]
+        },
+        "input_size": [
+            [
+                1,
+                512,
+                256,
+                256
+            ],
+            [
+                1024,
+                512,
+                3,
+                3
+            ],
+            null,
+            1,
+            1,
+            1,
+            1,
+            [
+                1024
+            ],
+            [
+                1024
+            ],
+            [
+                1024
+            ],
+            [
+                1024
+            ],
+            false,
+            0.1,
+            1e-05,
+            false
+        ],
+        "ms": 9.603584289550781,
+        "GB/s": 43.894438085857445,
+        "TFLOPS": 64.44239204328875
+    },
+    {
+        "index": 4,
+        "expected": 5,
+        "template": "7e1a9379a2637b5011abafef9cab6be20aae7b921a6ff2036d78f5d10d1c74c4",
+        "environment": {
+            "seed": 0,
+            "tf32_matmul": false,
+            "tf32_cudnn": false,
+            "triton_f32_default": "ieee",
+            "schema": 4,
+            "machine": "4090",
+            "gpu": "NVIDIA GeForce RTX 4090",
+            "compute_capability": "8.9",
+            "sm_count": 128,
+            "total_memory_mib": 24080,
+            "torch": "2.11.0+cu128",
+            "cuda_build": "12.8",
+            "triton": "3.6.0",
+            "warmup_ms": 100,
+            "rep_ms": 1000,
+            "statistic": "median"
+        },
+        "ok": true,
+        "signature": {
+            "tuple": [
+                {
+                    "shape": [
+                        1,
+                        1024,
+                        512,
+                        512
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        268435456,
+                        262144,
+                        512,
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        2048,
+                        1024,
+                        3,
+                        3
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        9216,
+                        9,
+                        3,
+                        1
+                    ]
+                },
+                {
+                    "NoneType": null
+                },
+                {
+                    "int": 1
+                },
+                {
+                    "int": 1
+                },
+                {
+                    "int": 1
+                },
+                {
+                    "int": 1
+                },
+                {
+                    "shape": [
+                        2048
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        2048
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        2048
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "shape": [
+                        2048
+                    ],
+                    "dtype": "torch.float32",
+                    "stride": [
+                        1
+                    ]
+                },
+                {
+                    "bool": false
+                },
+                {
+                    "float": 0.1
+                },
+                {
+                    "float": 1e-05
+                },
+                {
+                    "bool": false
+                }
+            ]
+        },
+        "input_size": [
+            [
+                1,
+                1024,
+                512,
+                512
+            ],
+            [
+                2048,
+                1024,
+                3,
+                3
+            ],
+            null,
+            1,
+            1,
+            1,
+            1,
+            [
+                2048
+            ],
+            [
+                2048
+            ],
+            [
+                2048
+            ],
+            [
+                2048
+            ],
+            false,
+            0.1,
+            1e-05,
+            false
+        ],
+        "ms": 245.83065032958984,
+        "GB/s": 13.410678072811413,
+        "TFLOPS": 40.26684980975503
+    }
+]
